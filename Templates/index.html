@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Personality Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Customer Personality Analysis</h1>
+        <p>Prédiction de la réponse du client à une campagne marketing</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Informations du client</h2>
+
+        <form id="predictionForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Année de naissance</label>
+                    <input type="number" id="Year_Birth" value="1970" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Éducation</label>
+                    <select id="Education" required>
+                        <option value="Graduation">Graduation</option>
+                        <option value="PhD">PhD</option>
+                        <option value="Master">Master</option>
+                        <option value="2n Cycle">2n Cycle</option>
+                        <option value="Basic">Basic</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Situation familiale</label>
+                    <select id="Marital_Status" required>
+                        <option value="Married">Married</option>
+                        <option value="Together">Together</option>
+                        <option value="Single">Single</option>
+                        <option value="Divorced">Divorced</option>
+                        <option value="Widow">Widow</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Revenu annuel</label>
+                    <input type="number" id="Income" value="50000" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Enfants à domicile</label>
+                    <input type="number" id="Kidhome" value="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Adolescents à domicile</label>
+                    <input type="number" id="Teenhome" value="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Date d'inscription</label>
+                    <input type="date" id="Dt_Customer" value="2020-01-01" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Dernier achat (jours)</label>
+                    <input type="number" id="Recency" value="50" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Dépenses en vins</label>
+                    <input type="number" id="MntWines" value="300" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Dépenses en fruits</label>
+                    <input type="number" id="MntFruits" value="20" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Dépenses en viande</label>
+                    <input type="number" id="MntMeatProducts" value="100" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Dépenses en poisson</label>
+                    <input type="number" id="MntFishProducts" value="30" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Dépenses en sucreries</label>
+                    <input type="number" id="MntSweetProducts" value="20" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Dépenses en or</label>
+                    <input type="number" id="MntGoldProds" value="40" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Achats avec réduction</label>
+                    <input type="number" id="NumDealsPurchases" value="2" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Achats sur le Web</label>
+                    <input type="number" id="NumWebPurchases" value="4" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Achats catalogue</label>
+                    <input type="number" id="NumCatalogPurchases" value="2" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Achats en magasin</label>
+                    <input type="number" id="NumStorePurchases" value="5" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Visites Web par mois</label>
+                    <input type="number" id="NumWebVisitsMonth" value="5" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Campagne 3 acceptée</label>
+                    <select id="AcceptedCmp3">
+                        <option value="0">Non</option>
+                        <option value="1">Oui</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Campagne 4 acceptée</label>
+                    <select id="AcceptedCmp4">
+                        <option value="0">Non</option>
+                        <option value="1">Oui</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Campagne 5 acceptée</label>
+                    <select id="AcceptedCmp5">
+                        <option value="0">Non</option>
+                        <option value="1">Oui</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Campagne 1 acceptée</label>
+                    <select id="AcceptedCmp1">
+                        <option value="0">Non</option>
+                        <option value="1">Oui</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Campagne 2 acceptée</label>
+                    <select id="AcceptedCmp2">
+                        <option value="0">Non</option>
+                        <option value="1">Oui</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Réclamation</label>
+                    <select id="Complain">
+                        <option value="0">Non</option>
+                        <option value="1">Oui</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button type="submit">Prédire la réponse du client</button>
+
+        </form>
+
+        <div id="result" class="result"></div>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
